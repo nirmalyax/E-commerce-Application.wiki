@@ -1,4 +1,4 @@
-Certainly! Below is a sample outline for an E-commerce Application wiki that covers various aspects of the application. You can use this as a starting point and expand upon each section with detailed information, guides, and resources.
+
 
 # E-commerce Application Wiki
 
